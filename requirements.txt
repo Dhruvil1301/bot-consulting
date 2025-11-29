@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+langchain
+langchain-google-genai
+google-generativeai
+langchain-community
+psycopg2-binary
+qdrant-client
+httpx
+logging
